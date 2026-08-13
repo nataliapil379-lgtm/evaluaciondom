@@ -1,0 +1,16 @@
+  <style>
+    .card {
+        width: 300px;
+        padding: 20px;
+        margin: 20px;
+        border: 2px solid #ccc;
+    }
+
+    .destacada {
+        background-color: #ffff3c;
+    }
+
+    .inactiva {
+        opacity: 0.5;
+    }
+</style>
